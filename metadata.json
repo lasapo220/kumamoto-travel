@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Kumamoto Travel Guide",
+  "description": "您的日本熊本縣自由行智能助手。提供行程規劃、景點介紹、美食推薦以及即時 AI 旅遊諮詢。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
